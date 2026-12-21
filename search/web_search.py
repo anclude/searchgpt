@@ -68,4 +68,3 @@ def show_search():
                 )
 
             st.divider()
-          
